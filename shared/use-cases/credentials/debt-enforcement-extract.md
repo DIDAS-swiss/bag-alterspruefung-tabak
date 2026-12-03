@@ -1,16 +1,16 @@
 ---
 id: debt-enforcement-extract
-titel: Debt enforcement register extract
-version: fce16ec4bab7
-kontexte: []
-sektoren: []
-quelle: DIDAS-swiss/use-case-repository:credentials/debt-enforcement-extract.md
-geaendert: '2026-11-05'
-art: credentials
-stufe: signal
-angebot: emerging
+title: Debt enforcement register extract
+version: c43de0b1c286
+contexts: []
+sectors: []
+source: DIDAS-swiss/use-case-repository:credentials/debt-enforcement-extract.md
+changed: '2026-11-05'
+kind: credentials
+stage: signal
+supply: emerging
 link: https://didas-swiss.github.io/use-case-repository/credentials/debt-enforcement-extract.html
-formular_aenderung: https://github.com/DIDAS-swiss/use-case-repository/issues/new?template=change-entry.yml
+change_form: https://github.com/DIDAS-swiss/use-case-repository/issues/new?template=change-entry.yml
 ---
 
 Whether debt enforcement proceedings or loss certificates are registered against a person. It replaces the paper extract used for creditworthiness checks.

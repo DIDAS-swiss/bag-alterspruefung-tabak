@@ -1,25 +1,25 @@
 ---
 id: mdl-age-bridge
-titel: Assess a driving credential as an age-proof option
-version: fce16ec4bab7
-kontexte: []
-sektoren:
+title: Assess a driving credential as an age-proof option
+version: c43de0b1c286
+contexts: []
+sectors:
 - '47'
 - '84'
-quelle: DIDAS-swiss/use-case-repository:intake/2026-11-didas-use-case-backlog-v2.csv#mdl-age-bridge
-geaendert: '2026-11-23'
-art: use-cases
-stufe: signal
+source: DIDAS-swiss/use-case-repository:intake/2026-11-didas-use-case-backlog-v2.csv#mdl-age-bridge
+changed: '2026-11-23'
+kind: use-cases
+stage: signal
 link: https://github.com/DIDAS-swiss/use-case-repository/issues?q=is%3Aissue+label%3Ause-case+%22mdl-age-bridge%22
-pruefstelle: ''
-pruefstellen_frage: ''
-evidenz: hypothesis
+verifier: ''
+verifier_question: ''
+evidence: hypothesis
 credentials:
 - digital-driving-licence
 - learner-permit-elfa
-glossar: []
+glossary: []
 trust_flows: []
-formular_aenderung: https://github.com/DIDAS-swiss/use-case-repository/issues/new?template=change-entry.yml
+change_form: https://github.com/DIDAS-swiss/use-case-repository/issues/new?template=change-entry.yml
 ---
 
-Ein Detailhändler, Kiosk oder eine Bar, die eine Altersgrenze von 16 oder 18 Jahren prüfen müssen, könnten einen von einem kantonalen Strassenverkehrsamt ausgestellten digitalen Fahrausweis-Nachweis (heute den elektronischen Lernfahrausweis, später den digitalen Führerausweis) als alternativen Altersnachweis akzeptieren. Das funktioniert nur, wenn der Nachweis eine verwendbare Altersangabe enthält und die Verwendung ausserhalb des Strassenverkehrs akzeptiert ist. Es handelt sich um eine Variante der Fälle zur Alterskontrolle.
+A retailer, kiosk or bar that must check a 16 or 18 age limit could accept a digital driving credential issued by a cantonal road traffic office (today the electronic learner's permit, later the digital driving licence) as an alternative age proof. This only works where the credential exposes a usable age claim and the use outside driving is accepted. It is a variant of the age-check cases.

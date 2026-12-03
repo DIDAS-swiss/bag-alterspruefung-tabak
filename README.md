@@ -1,80 +1,44 @@
-# Arbeitsraum Vertrauensinfrastruktur: Vorlage
+# Industry consultation on age verification for tobacco products
 
-Klonbare Vorlage für einen offenen Arbeitsraum zu einer Konsultation oder einem
-Vorhaben zur Vertrauensinfrastruktur. Trägerorganisationen können Bundesämter,
-kantonale und kommunale Verwaltungen, die Digitale Verwaltung Schweiz (DVS) oder
-private Unternehmen sein. DIDAS pflegt die Vorlage.
+**Website: <https://didas-swiss.github.io/bag-alterspruefung-tabak/>**
 
-## Instanz einrichten
+Workspace of the industry consultation on age verification in the sale of tobacco
+products. Host organisation: Federal Office of Public Health FOPH. DIDAS
+orchestrates the consultation.
 
-1. «Use this template» wählen und das Repository in der eigenen Organisation anlegen.
-2. `config/instanz.yml` anpassen: Trägerorganisation, Kennung, Kontakt, Sektoren,
-   Anwendungsfälle, Ziel der Aktionen. `ist_vorlage` auf `false` setzen.
-3. Logo unter `assets/` ablegen und den Pfad in `config/instanz.yml` eintragen.
-4. Unter *Settings → Pages* die Quelle «GitHub Actions» wählen.
-5. GitHub App für den Abgleich einrichten (siehe unten) und die Secrets
-   `SYNC_APP_ID` und `SYNC_APP_KEY` setzen.
+Created from the template
+[trust-consultation-template](https://github.com/DIDAS-swiss/trust-consultation-template)
+([website](https://didas-swiss.github.io/trust-consultation-template/)).
 
-Code, Layout und Workflows bleiben unverändert (Ziff. 1.3 der Vorgabe). Der
-Workflow `pages.yml` erzeugt Formulare und Website aus der Konfiguration.
+## Take part
 
-## Inhalt
+- Read the [participation terms](templates/participation-terms.md) and accept them
+  by e-mail to the address on the [contact page](https://didas-swiss.github.io/bag-alterspruefung-tabak/contact.html).
+- Questions, requirements, use cases, terms, tests and bugs: use the
+  [issue forms](https://github.com/DIDAS-swiss/bag-alterspruefung-tabak/issues/new/choose).
+  Do not enter confidential business information or real personal data.
 
-| Pfad | Inhalt |
+## Settings of this instance
+
+| Setting | Value |
 |---|---|
-| `config/instanz.yml` | alle Angaben der Trägerorganisation |
-| `docs/` | Quelle der Website (GitHub Pages) |
-| `vorlagen/` | Dokumentvorlagen in Markdown |
-| `shared/` | Kopien aus den zentralen Repositories, schreibgeschützt |
-| `beitraege/` | Beiträge an die zentralen Repositories |
-| `.github/ISSUE_TEMPLATE/` | Formulare, erzeugt aus der Konfiguration |
-| `.github/workflows/` | Website, Abgleich, Beiträge, Prüfungen, Übernahme der Vorlage |
-| `scripts/` | Werkzeuge der Workflows |
-| `harness/` | Abnahmeprüfung der Vorlage |
+| Sector | ISIC Rev. 5 / NOGA 2025 division 84, public administration; contains class 8412, public health |
+| Marking | `bag-alterspruefung-tabak`: use cases outside division 84 that name this id in `contexts` |
+| Scenarios | Online retail, vending machine, over-the-counter sale, online advertising, wallet |
 
-## Zentrale Repositories
+All settings: [config/instance.yml](config/instance.yml).
 
-| Repository | Funktion in der Instanz |
+## Content
+
+| Path | Content |
 |---|---|
-| [use-case-repository](https://github.com/DIDAS-swiss/use-case-repository) | Use Cases und Credentials der gewählten Sektoren; Formulare «Use-case candidate», «Credential need / supply signal», «Change to an entry» |
-| [Trust-Flow-Diagram-Repository](https://github.com/DIDAS-swiss/Trust-Flow-Diagram-Repository) | Trust Flows der gewählten Sektoren |
-| [didas-glossary](https://github.com/DIDAS-swiss/didas-glossary) | Begriffe der übernommenen Use Cases |
+| `config/instance.yml` | all settings of the host organisation |
+| `docs/` | source of the website (GitHub Pages) |
+| `templates/` | document templates in Markdown |
+| `shared/` | copies from the central repositories, read-only, updated by `sync-shared.yml` |
+| `contributions/` | contributions to the central repositories |
 
-## Workflows
-
-| Workflow | Auslöser | Wirkung |
-|---|---|---|
-| `pages.yml` | Push auf `main`, manuell | Formulare aus der Konfiguration erzeugen, Website bauen und veröffentlichen |
-| `sync-shared.yml` | wöchentlich, manuell | zentrale Einträge nach `shared/` übernehmen, Pull Request |
-| `contribute.yml` | Push auf `main` unter `beitraege/`, manuell | Pull Requests und Evidenz-Anträge in den zentralen Repositories |
-| `issue-to-beitrag.yml` | Label `angenommen` | Use-Case- und Glossar-Issues nach `beitraege/`, Pull Request |
-| `checks.yml` | Pull Request, Push | Prüfungen nach `scripts/checks.py` |
-| `template-sync.yml` | monatlich, manuell | Änderungen der Vorlage übernehmen, Pull Request |
-
-## GitHub App
-
-Der Abgleich verwendet eine GitHub App mit minimalen Berechtigungen (Ziff. 6.6):
-
-| Repository | Berechtigung |
-|---|---|
-| zentrale Repositories | Contents: read; für `contribute.yml` zusätzlich Contents: write und Pull requests: write; im Use-Case-Repository Issues: write |
-| diese Instanz | Contents: write, Pull requests: write |
-
-## Planstufen
-
-- GitHub Pages für ein privates Repository setzt eine kostenpflichtige Planstufe voraus.
-- Alle übrigen Funktionen laufen auf github.com mit dem Free-Plan und auf GitHub
-  Enterprise Server.
-
-## Prüfung lokal
-
-```bash
-pip install pyyaml
-python3 scripts/instanz.py forms
-python3 scripts/checks.py
-python3 -m unittest discover -s harness -v
-```
-
-Teilnahmebedingungen: [vorlagen/teilnahmebedingungen.md](vorlagen/teilnahmebedingungen.md).
-Rollen und Entscheidungswege: [GOVERNANCE.md](GOVERNANCE.md). Beitragsregeln:
+Workflows, the GitHub App and the local checks are described in the
+[template README](https://github.com/DIDAS-swiss/trust-consultation-template#readme).
+Roles and decision paths: [GOVERNANCE.md](GOVERNANCE.md). Contribution rules:
 [CONTRIBUTING.md](CONTRIBUTING.md).

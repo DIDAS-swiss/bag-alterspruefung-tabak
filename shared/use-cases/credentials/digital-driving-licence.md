@@ -1,16 +1,16 @@
 ---
 id: digital-driving-licence
-titel: Digital driving licence
-version: fce16ec4bab7
-kontexte: []
-sektoren: []
-quelle: DIDAS-swiss/use-case-repository:credentials/digital-driving-licence.md
-geaendert: '2026-11-10'
-art: credentials
-stufe: signal
-angebot: emerging
+title: Digital driving licence
+version: c43de0b1c286
+contexts: []
+sectors: []
+source: DIDAS-swiss/use-case-repository:credentials/digital-driving-licence.md
+changed: '2026-11-10'
+kind: credentials
+stage: signal
+supply: emerging
 link: https://didas-swiss.github.io/use-case-repository/credentials/digital-driving-licence.html
-formular_aenderung: https://github.com/DIDAS-swiss/use-case-repository/issues/new?template=change-entry.yml
+change_form: https://github.com/DIDAS-swiss/use-case-repository/issues/new?template=change-entry.yml
 ---
 
 That the holder is entitled to drive vehicles of the listed categories, with

@@ -1,16 +1,16 @@
 ---
 id: swiss-e-id
-titel: Swiss e-ID
-version: fce16ec4bab7
-kontexte: []
-sektoren: []
-quelle: DIDAS-swiss/use-case-repository:credentials/swiss-e-id.md
-geaendert: '2026-11-10'
-art: credentials
-stufe: candidate
-angebot: emerging
+title: Swiss e-ID
+version: c43de0b1c286
+contexts: []
+sectors: []
+source: DIDAS-swiss/use-case-repository:credentials/swiss-e-id.md
+changed: '2026-11-10'
+kind: credentials
+stage: candidate
+supply: emerging
 link: https://didas-swiss.github.io/use-case-repository/credentials/swiss-e-id.html
-formular_aenderung: https://github.com/DIDAS-swiss/use-case-repository/issues/new?template=change-entry.yml
+change_form: https://github.com/DIDAS-swiss/use-case-repository/issues/new?template=change-entry.yml
 ---
 
 The state-issued electronic proof of identity of a person under the e-ID Act

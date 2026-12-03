@@ -1,0 +1,22 @@
+{
+ "synced": "2026-12-03",
+ "versions": {
+  "use_cases": "c43de0b1c286",
+  "trust_flows": "6c730d47488a",
+  "glossary": "4348adbaa741"
+ },
+ "count": {
+  "use-cases": 49,
+  "credentials": 8,
+  "glossary": 0,
+  "trust-flows": 0
+ },
+ "removed": [
+  "shared/use-cases/age-online-alcohol.md",
+  "shared/use-cases/age-pos-alcohol-tobacco.md",
+  "shared/use-cases/tobacco-ads-adults.md",
+  "shared/use-cases/tobacco-age-kiosk.md",
+  "shared/use-cases/tobacco-age-online.md",
+  "shared/use-cases/tobacco-age-vending.md"
+ ]
+}
