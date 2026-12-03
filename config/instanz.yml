@@ -19,7 +19,7 @@ kontakt:
   email: kontakt@example.org      # vom BAG festzulegen
   hinweis: Die Annahme der Teilnahmebedingungen erfolgt per E-Mail an diese Adresse.
 vorlage:
-  repository: DIDAS-swiss/consultation-template
+  repository: DIDAS-swiss/trust-consultation-template
   zweig: main
 zentral:
   use_cases:
