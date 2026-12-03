@@ -3,7 +3,7 @@ traegerorganisation:
   name: Bundesamt für Gesundheit (BAG)
   kurzname: BAG
   website: ''
-  logo: assets/logo.svg
+  logo: assets/logo-bag.webp
   farben:
     primaer: '#0b7285'
     sekundaer: '#495057'
