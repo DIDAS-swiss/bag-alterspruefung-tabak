@@ -26,7 +26,7 @@ instance:
 languages: [en]
 
 contact:
-  email: contact@example.org     # to be set by the FOPH
+  email: tobacco@didas.swiss
   note: Participants accept the participation terms by e-mail to this address.
 
 # The template repository this instance was created from (spec §1.7).
