@@ -2,7 +2,8 @@
 
 Annex A to the participation terms. One test plan per participant, completed with
 DIDAS and confirmed in text form by both before the test starts. The FOPH receives
-it for information.
+it for information. Structure per the OECD Regulatory Sandbox Toolkit (2025),
+Box 2.2 and Box C.2.
 
 Goal: to show how age verification systems under Art. 23a TabPG can be implemented
 in a practical, proportionate and data-minimising way.
@@ -22,7 +23,7 @@ receives it for information.
 | Field | Entry |
 |---|---|
 | Participant (company or organisation, registered office) | |
-| Scenario | ☐ Online retail ☐ Vending machine ☐ Over-the-counter sale (kiosk and point of sale) ☐ Online advertising |
+| Scenario | ☐ Online retail ☐ Vending machine ☐ Over-the-counter sale ☐ Online advertising |
 | Version, date (changes in text form) | |
 | Reference | participation terms of the regulatory sandbox on age verification for tobacco products, Annex A |
 
@@ -46,7 +47,7 @@ result.
 
 | No. | Area | Points to consider (not exhaustive) | Participant's entries |
 |---|---|---|---|
-| 1 | **Subject and procedure:** which procedures are tested in which channels, and which assumption is the test to confirm? *Enter:* scenario and channel; procedure; issuer and source of «age_over_18»; wallet; test question. Per approach if there are several. Technical details in the section Review checkpoints. | Point in time of the check: online before the sale is concluded, vending machine before dispensing; kiosk and point of sale do not fall under Art. 23a TabPG. Procedures: e-ID online or on site (generic verifier of the Confederation, check app under Art. 9 BGEID), private credential, identity document shown to staff, third-party provider; several approaches can be compared. Wallet: e-ID only in the swiyu wallet, third-party wallets for other credentials; credentials under the sector governance framework; conformity with BGEID and the Swiss Profile; for e-ID-based verification, alignment with the future e-ID ordinance. Private credential: onboarding per section Review checkpoints. Trust flow mapping with governance swimlane and link (section Iterative trust flow mapping); use case in the [DIDAS use-case repository](https://didas-swiss.github.io/use-case-repository/). | |
+| 1 | **Subject and procedure:** which procedures are tested in which channels, and which assumption is the test to confirm? *Enter:* scenario and channel; procedure; issuer and source of «age_over_18»; wallet; test question. Per approach if there are several. Technical details in the section Review checkpoints. | Point in time of the check: online before the sale is concluded, vending machine before dispensing; over-the-counter sale (kiosk and point of sale) does not fall under Art. 23a TabPG. Procedures: e-ID online or on site (generic verifier of the Confederation, check app under Art. 9 BGEID), private credential, identity document shown to staff, third-party provider; several approaches can be compared. Wallet: e-ID only in the swiyu wallet, third-party wallets for other credentials; credentials under the sector governance framework; conformity with BGEID and the Swiss Profile; for e-ID-based verification, alignment with the future e-ID ordinance. Private credential: onboarding per section Review checkpoints. Trust flow mapping with governance swimlane and link (section Iterative trust flow mapping); use case in the [DIDAS use-case repository](https://didas-swiss.github.io/use-case-repository/). | |
 | 2 | **Period and stages:** when does which stage run, and what has to be ready beforehand? *Enter:* stages with start, expected end, milestones; dependencies with persons responsible. | Test phase planned until 19.2.2027; stages, e.g. integration, test with test credentials, test with a test group, evaluation. Dependencies: sandbox access, onboarding in the base and trust registries, suppliers, third-party wallet for credentials other than the e-ID; version of the Swiss Profile and of the sandbox of the Confederation. | |
 | 3 | **Principles and guardrails of the FOPH:** how does the procedure meet the principles, and where are there conflicts? *Enter* in Table 1b. | See Table 1b. | |
 | 4 | **Parties and responsibilities:** who takes part, who is responsible for what, and which rules apply or should apply? *Enter:* parties with role per stage and contact person; third-party providers; rules, credentials and claims that are expected to be needed. | Participant, suppliers, issuer, wallet provider, project team. Joint participation with other participants and industry or professional bodies: one test plan per participant, shared parts recorded identically, each decides which entries it keeps to itself. Third-party providers: selection, contract, ongoing control; the obligation stays with the participant (Art. 23a para. 1 TabPG). Duties of care as verifier (Art. 23 BGEID): section Review checkpoints, row Verifier governance and compliance. With a private credential: draft of a sector governance framework (Table 1a); practice statements; information security (e.g. ISO/IEC 27001). | |
@@ -121,7 +122,7 @@ per procedure and channel. Delivered weekly in aggregated form (participation te
 | Onboarding | per role (customer, issuer, verifier): share of completed onboardings, duration (median) and drop-outs per step; with a private credential up to issuance (section Review checkpoints, onboarding) | %, minutes | | | |
 | Deletion | share of checks for which the deletion of the check data is demonstrated (section Review checkpoints) | % | | 100 % | |
 | Availability | availability of verifier, registry and status list; number of checks without network connection and their result | %, number | | | |
-| Visual check on site | kiosk and vending machine: share of checks with an additional visual check of the facial image; duration; rejections due to this check | %, seconds, number | | | |
+| Visual check on site | over-the-counter sale and vending machine: share of checks with an additional visual check of the facial image; duration; rejections due to this check | %, seconds, number | | | |
 | Customer satisfaction | rating of the check by the test group, e.g. comprehensibility and effort; only with consent (Table 1 no. 6) | scale, number of answers | | | |
 
 ## Joint review
