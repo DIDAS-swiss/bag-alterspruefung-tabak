@@ -1,7 +1,7 @@
 ---
 id: learner-permit-elfa
 title: Electronic learner's permit (eLFA)
-version: c43de0b1c286
+version: 90ef613adaaa
 contexts: []
 sectors: []
 source: DIDAS-swiss/use-case-repository:credentials/learner-permit-elfa.md

@@ -1,7 +1,7 @@
 ---
 id: repair-assessment
 title: Repair assessment
-version: c43de0b1c286
+version: 90ef613adaaa
 contexts: []
 sectors: []
 source: DIDAS-swiss/use-case-repository:credentials/repair-assessment.md

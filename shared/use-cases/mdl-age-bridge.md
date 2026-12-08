@@ -1,13 +1,14 @@
 ---
 id: mdl-age-bridge
 title: Assess a driving credential as an age-proof option
-version: c43de0b1c286
-contexts: []
+version: 90ef613adaaa
+contexts:
+- bag-alterspruefung-tabak
 sectors:
 - '47'
 - '84'
 source: DIDAS-swiss/use-case-repository:intake/2026-11-didas-use-case-backlog-v2.csv#mdl-age-bridge
-changed: '2026-11-23'
+changed: '2026-12-03'
 kind: use-cases
 stage: signal
 link: https://github.com/DIDAS-swiss/use-case-repository/issues?q=is%3Aissue+label%3Ause-case+%22mdl-age-bridge%22

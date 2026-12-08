@@ -1,7 +1,7 @@
 ---
 id: swiss-e-id
 title: Swiss e-ID
-version: c43de0b1c286
+version: 90ef613adaaa
 contexts: []
 sectors: []
 source: DIDAS-swiss/use-case-repository:credentials/swiss-e-id.md

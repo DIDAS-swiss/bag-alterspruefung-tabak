@@ -1,13 +1,13 @@
 ---
 id: eur1-certificates-of-origin
 title: Verify a digital EUR.1 certificate
-version: c43de0b1c286
+version: 90ef613adaaa
 contexts: []
 sectors:
 - '84'
 - G
 source: DIDAS-swiss/use-case-repository:intake/2026-11-didas-use-case-backlog-v2.csv#eur1-certificates-of-origin
-changed: '2026-11-23'
+changed: '2026-12-03'
 kind: use-cases
 stage: signal
 link: https://github.com/DIDAS-swiss/use-case-repository/issues?q=is%3Aissue+label%3Ause-case+%22eur1-certificates-of-origin%22

@@ -1,14 +1,14 @@
 ---
 id: regulatory-reporting-vc
 title: Authenticate the submission of a regulatory report
-version: c43de0b1c286
+version: 90ef613adaaa
 contexts: []
 sectors:
 - '64'
 - '65'
 - '84'
 source: DIDAS-swiss/use-case-repository:intake/2026-11-didas-use-case-backlog-v2.csv#regulatory-reporting-vc
-changed: '2026-11-23'
+changed: '2026-12-03'
 kind: use-cases
 stage: signal
 link: https://github.com/DIDAS-swiss/use-case-repository/issues?q=is%3Aissue+label%3Ause-case+%22regulatory-reporting-vc%22

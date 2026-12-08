@@ -1,13 +1,13 @@
 ---
 id: epd-access-eid-agov
 title: Verify identity when opening an electronic patient record
-version: c43de0b1c286
+version: 90ef613adaaa
 contexts: []
 sectors:
 - '86'
 - '84'
 source: DIDAS-swiss/use-case-repository:intake/2026-11-didas-use-case-backlog-v2.csv#epd-access-eid-agov
-changed: '2026-11-23'
+changed: '2026-12-03'
 kind: use-cases
 stage: signal
 link: https://github.com/DIDAS-swiss/use-case-repository/issues?q=is%3Aissue+label%3Ause-case+%22epd-access-eid-agov%22

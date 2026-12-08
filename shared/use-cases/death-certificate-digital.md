@@ -1,13 +1,13 @@
 ---
 id: death-certificate-digital
 title: Submit a medical death notification
-version: c43de0b1c286
+version: 90ef613adaaa
 contexts: []
 sectors:
 - '84'
 - '86'
 source: DIDAS-swiss/use-case-repository:intake/2026-11-didas-use-case-backlog-v2.csv#death-certificate-digital
-changed: '2026-11-23'
+changed: '2026-12-03'
 kind: use-cases
 stage: signal
 link: https://github.com/DIDAS-swiss/use-case-repository/issues?q=is%3Aissue+label%3Ause-case+%22death-certificate-digital%22

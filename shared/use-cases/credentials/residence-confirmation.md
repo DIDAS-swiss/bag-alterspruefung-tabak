@@ -1,7 +1,7 @@
 ---
 id: residence-confirmation
 title: Residence confirmation
-version: c43de0b1c286
+version: 90ef613adaaa
 contexts: []
 sectors: []
 source: DIDAS-swiss/use-case-repository:credentials/residence-confirmation.md

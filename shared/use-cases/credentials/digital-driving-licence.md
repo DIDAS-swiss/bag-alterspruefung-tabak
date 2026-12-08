@@ -1,7 +1,7 @@
 ---
 id: digital-driving-licence
 title: Digital driving licence
-version: c43de0b1c286
+version: 90ef613adaaa
 contexts: []
 sectors: []
 source: DIDAS-swiss/use-case-repository:credentials/digital-driving-licence.md

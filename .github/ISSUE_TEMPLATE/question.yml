@@ -18,6 +18,7 @@ body:
     - Over-the-counter sale
     - Online advertising
     - Wallet
+    - Other
     description: The scenario of the project the contribution refers to.
   validations:
     required: true
