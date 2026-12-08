@@ -1,8 +1,5 @@
 # Participation terms: regulatory sandbox on age verification for tobacco products
 
-English translation of the final German version («Teilnahmebedingungen Regulatory
-Sandbox Altersprüfung Tabak»). In case of differences, the German version applies.
-
 | Field | Entry |
 |---|---|
 | Participant (company or organisation, registered office) | |

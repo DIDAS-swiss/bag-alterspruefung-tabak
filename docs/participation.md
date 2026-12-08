@@ -5,8 +5,7 @@ title: Participation
 # Participation
 
 1. DIDAS runs the sandbox on behalf of the FOPH under the
-   [participation terms](templates/participation-terms.html) (English translation;
-   the German version applies).
+   [participation terms](templates/participation-terms.html).
 2. Participants confirm the terms by e-mail of an authorised signatory to
    [{{ site.data.gen_instance.contact.email }}](mailto:{{ site.data.gen_instance.contact.email }}),
    with the entries of the confirmation of participation. An issue is not used for
